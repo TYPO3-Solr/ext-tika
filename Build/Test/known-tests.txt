@@ -1,3 +1,4 @@
+ApacheSolrForTypo3\Tika\Tests\Integration\Service\Extractor\ExtractorLoggerTest::extractorRegisteredInTypo3HasLogger	2
 ApacheSolrForTypo3\Tika\Tests\Integration\Service\Tika\AppServiceTest::callsTikaAppCorrectlyToGetMimeList	1
 ApacheSolrForTypo3\Tika\Tests\Integration\Service\Tika\AppServiceTest::canParseMimeList	1
 ApacheSolrForTypo3\Tika\Tests\Integration\Service\Tika\AppServiceTest::detectLanguageFromFileUsesLParameter	1
