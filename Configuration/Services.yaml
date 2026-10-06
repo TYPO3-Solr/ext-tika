@@ -13,6 +13,11 @@ services:
     public: true
     autowire: true
 
+  # TYPO3 takes the metadata extractors from the container, which injects the logger into autowired services only.
+  ApacheSolrForTypo3\Tika\Service\Extractor\:
+    resource: '../Classes/Service/Extractor/*'
+    autowire: true
+
   ApacheSolrForTypo3\Tika\Lowlevel\EventListener\BlindedSecrets:
     tags:
       - name: event.listener
