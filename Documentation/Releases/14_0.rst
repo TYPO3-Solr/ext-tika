@@ -5,6 +5,42 @@
 Releases 14.0
 =============
 
+Release 14.0.1
+==============
+
+This is a maintenance release for TYPO3 14 LTS.
+
+
+[TASK] Upgrade to Apache Tika 3.4.0
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+EXT:tika is now tested against Apache Tika 3.4.0, up from 3.3.1.
+Please update your Tika Server or Tika App to 3.4.0.
+
+Tika Server before 3.4.0 is affected by CVE-2026-49875, CVE-2026-50645, CVE-2026-54225, CVE-2026-57819,
+CVE-2026-2332, CVE-2026-6790, CVE-2025-11143 and CVE-2024-6763 in its bundled libraries. Tika 3.4.0 fixes them.
+
+.. important::
+
+      Tika Server 3.4.0 requires Java 17. The official Docker images ship it already;
+      if you run the server jar yourself on Java 11, update Java first.
+      Tika App 3.4.0 still runs on Java 11.
+
+The minimum Tika version, below which EXT:tika refuses to extract, stays at 3.2.2.
+Update to 3.4.0 nevertheless, and never make Tika Server reachable from untrusted networks.
+
+.. important::
+
+      Keep the Java that runs Tika up to date as well, see CVE-2026-114938. EXT:tika checks the Tika version only.
+
+      Of the official Docker images, only
+      :code:`apache/tika:3.4.0.0` (OpenJDK 25.0.5.1)
+      and :code:`apache/tika:3.3.3.1` (OpenJDK 21.0.13.1) contain a fixed Java.
+      The images :code:`3.2.2.0`, :code:`3.2.3.0`, :code:`3.3.0.0`, :code:`3.3.1.0` and :code:`3.3.3.0` were not rebuilt,
+      and there is no image for 3.3.2.
+      Use :code:`apache/tika:3.4.0.0-full`.
+
+
 Release 14.0.0
 ==============
 
