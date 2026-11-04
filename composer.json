@@ -175,7 +175,7 @@
     "TYPO3-Solr": {
       "ext-tika": {
         "require": {
-          "Tika": "3.3.1"
+          "Tika": "3.4.0"
         }
       }
     }
