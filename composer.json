@@ -165,6 +165,10 @@
     },
     "typo3/cms": {
       "extension-key": "tika",
+      "version": "14.0.x-dev",
+      "Package": {
+        "providesPackages": []
+      },
       "cms-package-dir": "{$vendor-dir}/typo3/cms",
       "web-dir": ".Build/Web"
     },
