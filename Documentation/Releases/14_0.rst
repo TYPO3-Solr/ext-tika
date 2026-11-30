@@ -41,6 +41,38 @@ Update to 3.4.0 nevertheless, and never make Tika Server reachable from untruste
       Use :code:`apache/tika:3.4.0.0-full`.
 
 
+[BUGFIX] Inject the logger into all metadata extractors
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+On TYPO3 14 the metadata extractors of EXT:tika got no logger, so an error during the metadata extraction or
+language detection ended in a PHP error instead of a log entry. Now all extractors get their logger.
+
+Fixes: `#272 <https://github.com/TYPO3-Solr/ext-tika/issues/272>`_
+
+
+All changes since 14.0.0:
+-------------------------
+
+- [TASK] Adjust .gitattributes to current sate of repo by Rafael Kähm `675c52e <https://github.com/TYPO3-Solr/ext-tika/commit/675c52e>`_
+- [TASK] Guard against silently losing a test case by Rafael Kähm `7ef07d4 <https://github.com/TYPO3-Solr/ext-tika/commit/7ef07d4>`_
+- [TASK] Test against the matching EXT:solr branch when upstream has one by Rafael Kähm `ddae23d <https://github.com/TYPO3-Solr/ext-tika/commit/ddae23d>`_
+- [TASK] Replace deprecated set-output with Environment Files by Rafael Kähm `25dba84 <https://github.com/TYPO3-Solr/ext-tika/commit/25dba84>`_
+- [BUGFIX] Make PHPStan find the EXT:solr bootstrap file by Rafael Kähm `eb8d880 <https://github.com/TYPO3-Solr/ext-tika/commit/eb8d880>`_
+- [TASK] Release via Tailor by Rafael Kähm `2b478b6 <https://github.com/TYPO3-Solr/ext-tika/commit/2b478b6>`_
+- [TASK] Upgrade to Apache Tika 3.4.0 by Rafael Kähm `7b3463c <https://github.com/TYPO3-Solr/ext-tika/commit/7b3463c>`_
+- [TASK] Do not load EXT:scheduler in integration tests by Rafael Kähm `056a901 <https://github.com/TYPO3-Solr/ext-tika/commit/056a901>`_
+- [BUGFIX] Inject the logger into all metadata extractors by Albrecht Köhnlein `45a355b <https://github.com/TYPO3-Solr/ext-tika/commit/45a355b>`_
+
+
+Contributors
+------------
+
+*   Albrecht Köhnlein
+*   Rafael Kähm
+
+Thanks to everyone who helped in creating this release!
+
+
 Release 14.0.0
 ==============
 
