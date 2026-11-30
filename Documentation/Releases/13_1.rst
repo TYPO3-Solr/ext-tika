@@ -8,7 +8,8 @@ Releases 13.1
 Release 13.1.1
 ==============
 
-This is a maintenance release for TYPO3 13 LTS.
+This is a maintenance release for TYPO3 13 LTS, which contains security fixes.
+Please update as soon as possible.
 
 
 [TASK] Upgrade to Apache Tika 3.4.0
@@ -39,6 +40,30 @@ Update to 3.4.0 nevertheless, and never make Tika Server reachable from untruste
       The images :code:`3.2.2.0`, :code:`3.2.3.0`, :code:`3.3.0.0`, :code:`3.3.1.0` and :code:`3.3.3.0` were not rebuilt,
       and there is no image for 3.3.2.
       Use :code:`apache/tika:3.4.0.0-full`.
+
+
+All changes since 13.1.0:
+-------------------------
+
+- [TASK] Prepare release-13.1.x branch by Rafael Kähm `40fc2ea <https://github.com/TYPO3-Solr/ext-tika/commit/40fc2ea>`_
+- [SECURITY] Security fix by Olivier Dobberkau `8f9a712 <https://github.com/TYPO3-Solr/ext-tika/commit/8f9a712>`_
+- [DOCS] Warn about skipSecurityChecks re-exposing known CVEs by Olivier Dobberkau `f892e47 <https://github.com/TYPO3-Solr/ext-tika/commit/f892e47>`_
+- [BUGFIX] Add exception handling to metadata extraction by Mario Lubenka `c67c059 <https://github.com/TYPO3-Solr/ext-tika/commit/c67c059>`_
+- [BUGFIX] Deduplicate array values in metadata normalization by Rafael Kähm `8b5dab3 <https://github.com/TYPO3-Solr/ext-tika/commit/8b5dab3>`_
+- [SECURITY] Security fix by Olivier Dobberkau `8250c07 <https://github.com/TYPO3-Solr/ext-tika/commit/8250c07>`_
+- [TASK] Replace deprecated set-output with Environment Files by Rafael Kähm `5100898 <https://github.com/TYPO3-Solr/ext-tika/commit/5100898>`_
+- [BUGFIX] Make PHPStan find the EXT:solr bootstrap file by Rafael Kähm `b7d8348 <https://github.com/TYPO3-Solr/ext-tika/commit/b7d8348>`_
+- [TASK] Upgrade to Apache Tika 3.4.0 by Rafael Kähm `ed88d0d <https://github.com/TYPO3-Solr/ext-tika/commit/ed88d0d>`_
+
+
+Contributors
+------------
+
+*   Mario Lubenka
+*   Olivier Dobberkau
+*   Rafael Kähm
+
+Thanks to everyone who helped in creating this release!
 
 
 Release 13.1.0
