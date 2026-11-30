@@ -71,7 +71,6 @@ abstract class ServiceIntegrationTestCase extends FunctionalTestCase
     ];
 
     protected array $coreExtensionsToLoad = [
-        'typo3/cms-scheduler',
         'typo3/cms-filemetadata',
         'typo3/cms-reports',
     ];
