@@ -28,7 +28,7 @@ Examples:
   $(basename "${COMPOSER_BINARY}") tika:download -- -D /tmp/tika-jars
   $(basename "${COMPOSER_BINARY}") tika:download -- -D /tmp/tika-jars
   $(basename "${COMPOSER_BINARY}") tika:download -- -D /tmp/tika-jars -C
-  $(basename "${COMPOSER_BINARY}") tika:download -- -D /tmp/tika-jars --check-signature --tika-version 3.2.3
+  $(basename "${COMPOSER_BINARY}") tika:download -- -D /tmp/tika-jars --check-signature --tika-version 3.4.0
 
 EOF
     exit
